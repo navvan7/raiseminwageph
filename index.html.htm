@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raise the Wage PH</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f7f9fc;
+      color: #1f2933;
+      line-height: 1.6;
+    }
+
+    /* NAVBAR */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: #0f5132;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 12px;
+    }
+
+    .nav-btn {
+      text-decoration: none;
+      padding: 8px 18px;
+      border-radius: 20px;
+      color: white;
+      font-weight: 500;
+    }
+
+    .nav-btn:hover {
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .primary-btn {
+      background-color: #ffc107;
+      color: #0f5132;
+      font-weight: bold;
+    }
+
+    /* HERO */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      background-color: #0f5132;
+      color: white;
+    }
+
+    .hero-text {
+      flex: 1;
+      padding: 80px 50px;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 28px;
+      border-radius: 25px;
+      background-color: #ffc107;
+      color: #0f5132;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .hero-img {
+      flex: 1;
+      background-color: #ffc107;
+      padding: 30px;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-img img {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 90px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #0f5132;
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+    }
+
+    .section-desc {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 60px;
+      font-size: 1.05rem;
+    }
+
+    /* CARDS (GENERAL) */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 35px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 28px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      padding: 40px 30px;
+    }
+
+    .card h3 {
+      color: #0f5132;
+      margin-top: 0;
+    }
+
+    /* WHY IT MATTERS */
+    .impact-wrapper {
+      background-color: #0f5132;
+      border-radius: 40px;
+      padding: 90px 60px;
+    }
+
+    .impact-wrapper .section-title {
+      color: white;
+      margin-bottom: 60px;
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 35px;
+    }
+
+    .impact-box {
+      background-color: white;
+      border-radius: 28px;
+      padding: 40px 30px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    /* TAKE ACTION */
+    .action {
+      text-align: center;
+      background-color: #ffc107;
+      border-radius: 40px;
+      padding: 80px 40px;
+    }
+
+    .action-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 36px;
+      border-radius: 30px;
+      background-color: #0f5132;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #0f5132;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 80px;
+    }
+
+    /* ANIMATION */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>RaiseMinWagePH</h2>
+    <div class="nav-buttons">
+      <a href="#about" class="nav-btn">About</a>
+      <a href="#issues" class="nav-btn">The Issues</a>
+      <a href="#impact" class="nav-btn">Why It Matters</a>
+       <a href="#podcast" class="nav-btn">Podcast</a>
+      <a href="#action" class="nav-btn primary-btn">Take Action</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero fade-in">
+    <div class="hero-text">
+      <p><strong>ADVOCACY FOR FILIPINO WORKERS</strong></p>
+      <h1>Give Workers a Minimum Wage They Can Live On</h1>
+      <p>Every Filipino deserves fair pay to achieve a decent quality of life.</p>
+      <a href="#action" class="hero-btn">Join the Movement</a>
+    </div>
+
+    <div class="hero-img">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.WEfn32xkbkeRG91B7FS7gwHaE8" alt="Filipino workers" />
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="fade-in">
+    <h2 class="section-title">About Our Advocacy</h2>
+    <p class="section-desc">
+      Raise the Minimum Wage PH is a grassroots movement advocating for fair and livable
+      wages for Filipino workers nationwide.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Fair and Livable Wages</h3>
+        <p> We advocate for wages that are fair and sufficient to meet basic needs such as food, housing, education, and healthcare. Every worker deserves a salary that supports a decent and dignified life. 
+
+</p>
+      </div>
+      <div class="card">
+        <h3>Respect for Workers’ Rights</h3>
+        <p> Our advocacy promotes respect for workers by supporting just compensation, safe working conditions, and equal pay for equal work, regardless of gender, position, or background.
+</p>
+      </div>
+      <div class="card">
+        <h3>Economic Growth Through Wage Increase</h3>
+        <p>We believe that increasing wages helps not only workers but also the economy. When workers earn more, they can support local businesses, reduce poverty, and contribute to sustainable national development.
+</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ISSUES -->
+  <section id="issues" class="fade-in">
+    <h2 class="section-title">The Issues</h2>
+    <p class="section-desc">
+      Problems Faced by Minimum Wage Workers in the Philippines (2020–2025)
+
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Wages Not Enough to Meet Cost of Living
+</h3>
+        <p> ‎- Minimum wages consistently fall below the family living wage estimated by labor groups. </p>
+        <p> ‎- Even with periodic wage hikes, increases are often too small and delayed to offset rising prices. ‎ Many workers remain “working poor” despite full-time employment. ‎</p>
+
+</p>
+      </div>
+      <div class="card">
+        <h3>Impact of COVID-19 (2020–2022)
+</h3>
+        <p> - Massive job losses, reduced work hours, and temporary closures during lockdowns. ‎</p>
+<p> - Many minimum wage earners shifted to "informal or contractual work" with no job security. </p>
+ <p>‎- Limited access to government aid due to documentation or employment status. </p>
+
+      </div>
+      <div class="card">
+        <h3> Inflation and Rising Prices (2022–2025) ‎ </h3>
+        <p>Sharp increases in:</p> ‎ ‎ 
+        ‎<p>- Inflation often outpaced wage hikes, eroding real income.</p>
+        ‎<p>- Minimum wage workers were among the hardest hit by the global inflation surge after the pandemic. </p>
+
+
+</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY IT MATTERS -->
+  <section id="impact" class="fade-in">
+    <div class="impact-wrapper">
+      <h2 class="section-title">Why It Matters</h2>
+
+      <div class="impact-grid">
+        <div class="impact-box">
+          <h3>Poverty Reduction</h3>
+          <p>
+            A fair minimum wage helps workers out of poverty and improves their
+            standard of living.
+          </p>
+        </div>
+        <div class="impact-box">
+          <h3>Economic Growth</h3>
+          <p>
+            When workers earn more, they spend more, improving local economies.
+          </p>
+        </div>
+        <div class="impact-box">
+          <h3>Dignity and Respect</h3>
+          <p>
+            A living wage shows workers they’re valued and deserve a fair share of
+            the wealth they help create.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- PODCAST -->
+  <section id="podcast" class="fade-in">
+    <h2 class="section-title">Listen to Our Podcast</h2>
+    <p class="section-desc">
+      Real conversations and stories about the fight for a livable minimum wage.
+    </p>
+
+    <div class="cards">
+      <div class="card" style="text-align:center;">
+        <audio controls style="width:100%;">
+          <audio src="/">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- TAKE ACTION -->
+  <section id="action" class="fade-in">
+    <div class="action">
+      <h2 class="section-title">Take Action</h2>
+      <p>Stand with Filipino workers. Demand a wage they can live on.</p>
+      <a href="#" class="action-btn">Sign the Petition</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Raise the Minimum Wage PH</p>
+    <p>Almoete, Garcia, Solomon, Elefante, Rodriguez</p>
+    <p>https://psa.gov.ph, https://www.adb.org, https://www.ibon.org, https://www.rappler.com, https://www.rappler.com</p>
+
+  </footer>
+
+  <!-- SCROLL ANIMATION -->
+  <script>
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+
+    document.querySelectorAll(".fade-in").forEach(el =>
+      observer.observe(el)
+    );
+  </script>
+
+</body>
+</html>
